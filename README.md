@@ -751,7 +751,7 @@ Publicly queryable without authentication. Exposes cryptographic hash values onl
 | Independent validation | Primary Attestor outside Prover trust boundary; Observation Point captures evidence independently |
 | Continuous integrity | stream_position_hash chain links every event; any tampering invalidates all subsequent events and final seal_hash |
 
-No existing AI governance or attestation framework — including POCI, AARM, or vendor safety frameworks — specifies or implements a mechanism equivalent to the DKP Valid Proof Stream. This specification and its reference implementation at ProofRegister.com constitute deployed prior art as of 2026-07-04.
+No existing AI governance or attestation framework currently specifies or implements a mechanism equivalent to the DKP Valid Proof Stream. This specification and its reference implementation at ProofRegister.com constitute deployed prior art as of 2026-07-04.
 
 ---
 
