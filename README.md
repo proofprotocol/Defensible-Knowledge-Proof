@@ -779,13 +779,13 @@ Craig Ellrod has been proving system and device behavior under defined test cond
 - **Proof of Efficacy (PoE) v0.1** — applies DKP to adversarial security agent validation
 - **Proof of Performance (PoP) v0.1** — applies DKP to system performance specification verification
 
-Both published by Craig Ellrod under CC BY 4.0.
+Both published by Craig Ellrod under CC BY-ND 4.0.
 
 ---
 
 ## Section 18 — Certification
 
-The DKP Protocol specification is published under Creative Commons Attribution 4.0 International (CC BY 4.0). Any party may implement, reference, or build upon it with attribution.
+The DKP Protocol specification is published under Creative Commons Attribution-NoDerivatives 4.0 International (CC BY-ND 4.0). Any party may implement, reference, or build upon it with attribution.
 
 Certification against DKP — the right to carry the ProofStamp mark — is retained by Craig Ellrod. The protocol is open. The stamp is not.
 
