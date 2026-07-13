@@ -1,12 +1,19 @@
-# Defensible Knowledge Proof (DKP) Protocol
+# PP-SPEC-001 · Proof Protocol Specification v1.1
 
-## Cryptographic Proof Framework for Independently Verifiable Execution Event Validation
+## Defensible Knowledge Proof (DKP) — Cryptographic Proof Framework for Independently Verifiable Execution Event Validation
 
 **Version:** 1.1 - Public Specification  
 **Issued by:** Craig Thomas Ellrod.  
 **Author:** Craig Ellrod, Founder & CEO  
-**License:** Creative Commons Attribution 4.0 International (CC BY 4.0)  
+**License:** Creative Commons Attribution-NoDerivatives 4.0 International (CC BY-ND 4.0)  
+**Document ID:** PP-SPEC-001  
+**Status:** Published  
+**Maintained by:** Proof Economy Standards Alliance (PESA)  
 **Specification URI:** proofprotocol.io  
+
+> **Proof Protocol is not a blockchain.** No token. No wallet. No chain. No gas fees. Proof is anchored to the NIST Randomness Beacon. The stamp is earned, not minted.
+>
+> Agents and humans do not trust agents. They trust proof.  
 
 **Changelog**
 - v1.0 — original release
