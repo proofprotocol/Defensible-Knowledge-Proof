@@ -1,3 +1,5 @@
+> **Zenodo DOI:** [10.5281/zenodo.21379780](https://doi.org/10.5281/zenodo.21379780) — Published 2026-07-15
+
 # PP-SPEC-001 · Proof Protocol™ Specification v1.1
 
 ## Defensible Knowledge Proof (DKP) - Cryptographic Proof Framework for Independently Verifiable Execution Event Validation
