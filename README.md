@@ -1,6 +1,6 @@
 # PP-SPEC-001 · Proof Protocol™ Specification v1.1
 
-## Defensible Knowledge Proof (DKP) — Cryptographic Proof Framework for Independently Verifiable Execution Event Validation
+## Defensible Knowledge Proof (DKP) - Cryptographic Proof Framework for Independently Verifiable Execution Event Validation
 
 **Version:** 1.1 - Public Specification  
 **Issued by:** Craig Thomas Ellrod.  
@@ -16,34 +16,34 @@
 > Agents and humans do not trust agents. They trust proof.  
 
 **Changelog**
-- v1.0 — original release
+- v1.0 - original release
 
 ---
 
 ## Contents
 
-- [Section 1 — Overview](#section-1--overview)
-- [Section 2 — The Problem DKP Solves](#section-2--the-problem-dkp-solves)
-- [Section 3 — Architecture](#section-3--architecture)
-- [Section 4 — Definitions](#section-4--definitions)
-- [Section 5 — The Five-Tier Corroboration Model](#section-5--the-five-tier-corroboration-model)
-- [Section 6 — Pre-Execution Commitment](#section-6--pre-execution-commitment)
-- [Section 7 — Attestation Architecture](#section-7--attestation-architecture-from-evidence-to-proof)
-- [Section 8 — DKP ProofBundle™ Format](#section-8--dkp-proofbundle-format)
-- [Section 9 — Attestation Registry Entry Format](#section-9--attestation-registry-entry-format)
-- [Section 10 — Zero-Knowledge Proofs](#section-10--zero-knowledge-proofs-where-they-fall-short)
-- [Section 11 — Valid Proof Event](#section-11--valid-proof-event)
-- [Section 12 — Extension Framework](#section-12--extension-framework)
-- [Section 13 — Proof Verifier](#section-13--proof-verifier)
-- [Section 14 — Agentic Extension](#section-14--agentic-extension-ai-agents-as-provers-witnesses-and-attestors)
-- [Section 15 — Valid Proof Stream](#section-15--valid-proof-stream)
-- [Section 16 — Prior Art and Category Provenance](#section-16--prior-art-and-category-provenance)
-- [Section 17 — Companion Standards](#section-17--companion-standards)
-- [Section 18 — Certification](#section-18--certification)
+- [Section 1 - Overview](#section-1--overview)
+- [Section 2 - The Problem DKP Solves](#section-2--the-problem-dkp-solves)
+- [Section 3 - Architecture](#section-3--architecture)
+- [Section 4 - Definitions](#section-4--definitions)
+- [Section 5 - The Five-Tier Corroboration Model](#section-5--the-five-tier-corroboration-model)
+- [Section 6 - Pre-Execution Commitment](#section-6--pre-execution-commitment)
+- [Section 7 - Attestation Architecture](#section-7--attestation-architecture-from-evidence-to-proof)
+- [Section 8 - DKP ProofBundle™ Format](#section-8--dkp-proofbundle-format)
+- [Section 9 - Attestation Registry Entry Format](#section-9--attestation-registry-entry-format)
+- [Section 10 - Zero-Knowledge Proofs](#section-10--zero-knowledge-proofs-where-they-fall-short)
+- [Section 11 - Valid Proof Event](#section-11--valid-proof-event)
+- [Section 12 - Extension Framework](#section-12--extension-framework)
+- [Section 13 - Proof Verifier](#section-13--proof-verifier)
+- [Section 14 - Agentic Extension](#section-14--agentic-extension-ai-agents-as-provers-witnesses-and-attestors)
+- [Section 15 - Valid Proof Stream](#section-15--valid-proof-stream)
+- [Section 16 - Prior Art and Category Provenance](#section-16--prior-art-and-category-provenance)
+- [Section 17 - Companion Standards](#section-17--companion-standards)
+- [Section 18 - Certification](#section-18--certification)
 
 ---
 
-## Section 1 — Overview
+## Section 1 - Overview
 
 The Defensible Knowledge Proof (DKP) Protocol is a domain-agnostic cryptographic proof framework that produces corroborated Proof Constructs - as distinguished from evidence artifacts - demonstrating that execution events occurred under pre-committed, independently verifiable conditions.
 
@@ -56,13 +56,13 @@ DKP is the underlying protocol for two companion standards:
 
 ---
 
-## Section 2 — The Problem DKP Solves
+## Section 2 - The Problem DKP Solves
 
 Every vendor and every AI agent attests to the efficacy of its own behavior. The vendor builds the product, runs the tests, interprets the results, and authors the report. The AI agent executes the action and generates the log. The buyer or relying party receives a claim. There is no structural mechanism by which the buyer can independently verify whether that claim reflects what actually happened.
 
 This is the **Self-Attestation Problem**: the party with the greatest interest in a favorable outcome is the sole author of the evidence for that outcome.
 
-The Self-Attestation Problem is structurally worse for AI agents than for vendor products or human organizations. An AI agent can generate plausible, internally consistent, cryptographically sealable records of events that never occurred — at machine speed, without human authorship, without detectable markers of fabrication, and without any party outside the agent's trust boundary being aware that fabrication has taken place. Standard cryptographic sealing mechanisms authenticate the seal. They cannot authenticate what is underneath it.
+The Self-Attestation Problem is structurally worse for AI agents than for vendor products or human organizations. An AI agent can generate plausible, internally consistent, cryptographically sealable records of events that never occurred - at machine speed, without human authorship, without detectable markers of fabrication, and without any party outside the agent's trust boundary being aware that fabrication has taken place. Standard cryptographic sealing mechanisms authenticate the seal. They cannot authenticate what is underneath it.
 
 Existing validation approaches produce **evidence artifacts**: records claiming that an event occurred, produced and sealed within a single organizational trust boundary, however cryptographically strong the sealing mechanism. Evidence can be fabricated. Evidence can be authored after the fact. A cryptographic hash only seals the misrepresentation.
 
@@ -70,7 +70,7 @@ DKP produces **Proof Constructs**. The distinction is structural: a Proof Constr
 
 ---
 
-## Section 3 — Architecture
+## Section 3 - Architecture
 
 The DKP Protocol operates on a layered architecture:
 
@@ -84,11 +84,11 @@ The DKP Protocol operates on a layered architecture:
 
 ---
 
-## Section 4 — Definitions
+## Section 4 - Definitions
 
 | Term | Definition |
 |------|------------|
-| Atomic Execution Unit (AEU) | The indivisible unit of execution in a DKP proof event. A single discrete action — committed to before execution, executed, witnessed by an independent Observation Point, and attested by the Primary Attestor. Actor-agnostic and domain-agnostic: an AEU may be an adversarial technique, an AI agent tool call, an API invocation, a workflow step, a privileged action, a transaction, a diagnostic decision, a custody transfer, or any other discrete action that must be proven to have occurred as stated. The DKP Protocol operates on AEUs regardless of what external taxonomy labels them. |
+| Atomic Execution Unit (AEU) | The indivisible unit of execution in a DKP proof event. A single discrete action - committed to before execution, executed, witnessed by an independent Observation Point, and attested by the Primary Attestor. Actor-agnostic and domain-agnostic: an AEU may be an adversarial technique, an AI agent tool call, an API invocation, a workflow step, a privileged action, a transaction, a diagnostic decision, a custody transfer, or any other discrete action that must be proven to have occurred as stated. The DKP Protocol operates on AEUs regardless of what external taxonomy labels them. |
 | Valid Proof Event | A sealed, attested ProofBundle™ produced from one or more Atomic Execution Units in a single campaign or proof run. Point-in-time but non-repudiable. The atomic proof construct of the DKP Protocol. A Valid Proof Event can stand alone as independent evidence. |
 | Valid Proof Stream | A continuous, live-queryable sequence of Valid Proof Events across time. Each AEU is attested in real time as it executes. The stream is queryable during execution at ProofRegister™.com/stream/{proof_id}. Constitutes the DKP implementation of continuous attestation. A Valid Proof Stream is composed of Valid Proof Events; a Valid Proof Event can exist without a Valid Proof Stream. |
 | Attestation Stream Event | The per-AEU attestation record within a Valid Proof Stream. Generated and signed by the Primary Attestor immediately upon AEU completion. Contains a NIST Beacon pulse anchor, evidence hash, and stream position hash linking it to the preceding event. |
@@ -97,23 +97,23 @@ The DKP Protocol operates on a layered architecture:
 | Evidence Artifact | A record claiming that an execution event occurred, produced and sealed within a single organizational trust boundary. Does not constitute a Proof Construct regardless of the strength of the sealing mechanism. |
 | Valid Proof | A ProofBundle™ that satisfies all structural integrity requirements, corroboration tier conditions, temporal ordering constraints, and attestation requirements defined in Section 11. A ProofBundle™ that fails any single condition is a Defective Proof and MUST NOT be treated as evidence of control, capability, or efficacy. |
 | Defective Proof | A ProofBundle™ that fails any single condition specified in Section 11. MUST NOT be relied upon for conformance claims, insurance submissions, or regulatory disclosure. |
-| Pre-Execution Commitment | A cryptographic hash of execution parameters — AEU identifier, target environment configuration hash, expected behavioral outcome, execution timestamp, and an External Randomness Source value — generated and signed before execution begins. Cannot be altered post-execution without detection. |
+| Pre-Execution Commitment | A cryptographic hash of execution parameters - AEU identifier, target environment configuration hash, expected behavioral outcome, execution timestamp, and an External Randomness Source value - generated and signed before execution begins. Cannot be altered post-execution without detection. |
 | External Randomness Source | A publicly verifiable, timestamped external entropy source independent of the prover system. Used to anchor the pre-execution commitment such that the commitment cannot be retroactively fabricated. The NIST Randomness Beacon is the reference implementation. |
 | Commitment Hash | The cryptographic hash constituting the pre-execution commitment record. Generated before execution begins. Signed by the prover system. |
 | ArenaTwin | A dynamically instantiated isolated digital twin of the target system or Agent Under Test, deployed from a reproducible infrastructure-as-code template, isolated at the network level from production systems, and destroyed after proof completion with destruction confirmation recorded in the DKP ProofBundle™. |
 | Observation Point | An independent evidence capture mechanism deployed outside the prover system's organizational trust boundary. The prover cannot author, modify, or suppress evidence captured by an Observation Point. |
 | Primary Attestor | A structurally independent attestation authority deployed outside the prover system's organizational trust boundary. Ships as a mandatory base component of every DKP deployment. Automatically attests every sealed DKP ProofBundle™ at T5 completion and every Attestation Stream Event in real time for Valid Proof Stream runs. In a base Craig Ellrod deployment, operated by Craig Thomas Ellrod. Identity, signing key, and verification endpoint published at ProofRegister™.com. |
-| Attestation Partner | Any independent institutional party — including insurers, auditors, regulators, legal counsel, and certification bodies — that independently reviews a sealed DKP ProofBundle™ and registers a signed attestation in the Attestation Registry via the Attestation Partner API. |
+| Attestation Partner | Any independent institutional party - including insurers, auditors, regulators, legal counsel, and certification bodies - that independently reviews a sealed DKP ProofBundle™ and registers a signed attestation in the Attestation Registry via the Attestation Partner API. |
 | Attestation Registry | A structured component of the DKP ProofBundle™ recording attestations from the Primary Attestor and any enrolled Attestation Partners. Initialized at seal time. Extensible over the lifetime of the ProofBundle™. |
 | DKP ProofBundle™ | The sealed, immutable artifact constituting a Valid Proof Event. Comprises execution evidence fields, an attestation_stream (if Valid Proof Stream), and an Attestation Registry initialized at seal time. |
-| ProofRegister™ | The Craig Ellrod public registry of sealed DKP ProofBundles. Publicly queryable. Contains only cryptographic hash values — no raw evidence data exposed publicly. Live at ProofRegister™.com. |
+| ProofRegister™ | The Craig Ellrod public registry of sealed DKP ProofBundles. Publicly queryable. Contains only cryptographic hash values - no raw evidence data exposed publicly. Live at ProofRegister™.com. |
 | ProofVault™ | The Craig Ellrod private, offline store of corroborating evidence for each DKP tier. Contains raw execution logs, witness signatures, analyst reports, and all supporting artifacts. Access-controlled. Produced on demand for audit, litigation, or regulatory review. |
 | ProofChain™ | A sequential linked chain of DKP ProofBundles, each containing the seal_hash of the preceding bundle. Alteration of any artifact in the chain invalidates all subsequent artifacts. |
 | ProofStamp™ | The Craig Ellrod certification mark issued upon successful completion of a DKP pipeline. Functions as a verifiable credential anchored in ProofRegister™. |
 | Proof Correlation Identifier (PCID) | A globally unique identifier for a DKP proof event, derived as a hash of the execution payload, the External Randomness Source output, and the custodian identity using SHA-256. Craig Ellrod operates as the independent custodian in the PCID architecture. |
 | Proof Efficacy Score (PES) | A derived metric computed from the corroboration tier, control outcome, evidence completeness, and Attestation Registry depth. Provides a normalized measure of proof grade suitable for comparison across proof events and reporting to relying parties. |
 | Control Outcome | A discrete classification of AEU execution behavior. See Section 11.3 for the full eleven-value enumeration. |
-| Relying Party | Any entity — auditor, regulator, insurer, counterparty, or automated verification system — that consumes a ProofBundle™ as evidence and requires independent assurance of its validity without relying on prover assertions. |
+| Relying Party | Any entity - auditor, regulator, insurer, counterparty, or automated verification system - that consumes a ProofBundle™ as evidence and requires independent assurance of its validity without relying on prover assertions. |
 | Agent Under Test (AUT) | An autonomous or semi-autonomous AI agent operating as the Prover system in a DKP proof event. Extends the System Under Test (SUT) and Device Under Test (DUT) methodology to agentic systems. See Section 14. |
 | AI Agent Trust Boundary | The set of systems, principals, and infrastructure within which an AI agent operates and over which a controlling party exercises authority. Determined by control of model weights, system prompt, inference infrastructure, or output logging. See Section 14. |
 | Independent AI Agent Witness | An AI agent that satisfies independence conditions IC-001 through IC-004 and therefore MAY serve as an Observation Point. See Section 14. |
@@ -122,7 +122,7 @@ The DKP Protocol operates on a layered architecture:
 
 ---
 
-## Section 5 — The Five-Tier Corroboration Model
+## Section 5 - The Five-Tier Corroboration Model
 
 The DKP Protocol assigns each proof event a corroboration tier based on the number and independence of evidence sources collected. The five tiers are sequential and non-skippable. Each tier is a necessary condition for the next.
 
@@ -138,7 +138,7 @@ The DKP Protocol assigns each proof event a corroboration tier based on the numb
 
 ---
 
-## Section 6 — Pre-Execution Commitment
+## Section 6 - Pre-Execution Commitment
 
 The pre-execution commitment is the architectural moat of the DKP Protocol. No competitor can replicate this step without having called the shot before execution.
 
@@ -150,13 +150,13 @@ Prior to any execution event, the prover system generates a Commitment Hash comp
 - The execution timestamp
 - A value derived from the contemporaneous External Randomness Source output
 
-The Commitment Hash is signed and recorded before execution begins. The External Randomness Source — a publicly verifiable, timestamped entropy source independent of the prover system — ensures that the commitment cannot be fabricated retroactively. Post-hoc fabrication is structurally impossible.
+The Commitment Hash is signed and recorded before execution begins. The External Randomness Source - a publicly verifiable, timestamped entropy source independent of the prover system - ensures that the commitment cannot be fabricated retroactively. Post-hoc fabrication is structurally impossible.
 
 This is the foundational distinction of the DKP Protocol from all prior art: BAS platforms, red team reports, compliance scanners, ZKPs, and cloud provider attestation schemes all produce evidence after the fact. DKP requires the claim to be made before the outcome is known. This property holds regardless of whether the actor is a human operator, an automated system, or an AI agent.
 
 ---
 
-## Section 7 — Attestation Architecture: From Evidence to Proof
+## Section 7 - Attestation Architecture: From Evidence to Proof
 
 The Attestation Registry is the mechanism by which a DKP ProofBundle™ transitions from a strong evidence artifact to a Proof Construct.
 
@@ -164,13 +164,13 @@ The Attestation Registry is the mechanism by which a DKP ProofBundle™ transiti
 
 Every DKP Protocol deployment includes a Primary Attestor service operated outside the customer's organizational trust boundary. Upon T5 completion, the proof orchestration layer automatically transmits the sealed ProofBundle™'s seal_hash to the Primary Attestor. The Primary Attestor independently verifies the ProofBundle™ structure, obtains a timestamp from an independent External Timestamp Authority (TSA), generates a signed attestation, and returns an Attestation Registry entry for inclusion in the ProofBundle™.
 
-For Valid Proof Stream runs, the Primary Attestor additionally signs each Attestation Stream Event in real time as each AEU completes execution — before the campaign run ends and before T5 sealing occurs.
+For Valid Proof Stream runs, the Primary Attestor additionally signs each Attestation Stream Event in real time as each AEU completes execution - before the campaign run ends and before T5 sealing occurs.
 
 This process is automatic, mandatory, and occurs before the ProofBundle™ is committed to ProofRegister™.
 
 ### Attestation Partners
 
-Independent Attestation Partners — including insurers, auditors, regulators, and legal counsel — may register attestations against any sealed DKP ProofBundle™ via the Attestation Partner API. Each registered attestation is appended to the Attestation Registry without modifying the sealed artifact.
+Independent Attestation Partners - including insurers, auditors, regulators, and legal counsel - may register attestations against any sealed DKP ProofBundle™ via the Attestation Partner API. Each registered attestation is appended to the Attestation Registry without modifying the sealed artifact.
 
 Attestation status is live and queryable in real time at each partner's verification endpoint, without requiring access to or cooperation of the prover system:
 
@@ -192,7 +192,7 @@ Proof strength accumulates over time. Static evidence artifacts cannot possess t
 
 ---
 
-## Section 8 — DKP ProofBundle™ Format
+## Section 8 - DKP ProofBundle™ Format
 
 | Field | Description |
 |-------|-------------|
@@ -217,7 +217,7 @@ Proof strength accumulates over time. Static evidence artifacts cannot possess t
 
 ---
 
-## Section 9 — Attestation Registry Entry Format
+## Section 9 - Attestation Registry Entry Format
 
 | Field | Description |
 |-------|-------------|
@@ -232,36 +232,36 @@ Proof strength accumulates over time. Static evidence artifacts cannot possess t
 
 ---
 
-## Section 10 — Zero-Knowledge Proofs: Where They Fall Short
+## Section 10 - Zero-Knowledge Proofs: Where They Fall Short
 
 Zero-Knowledge Proofs (ZKPs) are mathematically powerful. They are not a substitute for DKP.
 
 A ZKP verifies the seal. It proves that a computation was performed correctly without revealing the inputs. It cannot tell you what happened underneath the seal.
 
-DKP verifies what happened underneath the seal. It proves that a real-world execution event occurred — whether an adversarial technique, an AI agent action, a workflow step, or any Atomic Execution Unit — at a specific point in time, witnessed by structurally independent parties, before the outcome was known.
+DKP verifies what happened underneath the seal. It proves that a real-world execution event occurred - whether an adversarial technique, an AI agent action, a workflow step, or any Atomic Execution Unit - at a specific point in time, witnessed by structurally independent parties, before the outcome was known.
 
 The distinction is structural:
 
 - A ZKP proves a mathematical statement about data. It cannot prove that an AEU was executed as committed, because execution is a real-world event, not a mathematical proposition.
 - A ZKP has no independent attestation layer. No structurally independent party witnesses or attests the real-world event the ZKP purports to prove.
 - A ZKP requires trusted setup parameters or trusted verifiers in most practical implementations, relocating rather than eliminating the trust problem.
-- A ZKP applied to a fabricated log — including a log fabricated by an AI agent at machine speed — produces a mathematically valid proof of a false claim. DKP's pre-execution commitment makes fabrication of the underlying record structurally infeasible before the ZKP is ever applied.
+- A ZKP applied to a fabricated log - including a log fabricated by an AI agent at machine speed - produces a mathematically valid proof of a false claim. DKP's pre-execution commitment makes fabrication of the underlying record structurally infeasible before the ZKP is ever applied.
 
 ZKP verifies the seal. DKP verifies what happened underneath it.
 
 The DKP Protocol produces Proof Constructs rather than evidence artifacts through five structural properties:
 
-- The prover cannot author the Observation Point evidence — it is captured by parties outside the prover's trust boundary
-- The prover cannot author the Primary Attestor attestation — it is generated by a structurally independent party
-- The prover cannot author additional Attestation Partner attestations — each is generated independently
-- Fabricating a Proof Construct requires the simultaneous compromise of the prover system, at least one independent Observation Point, the Primary Attestor, and every enrolled Attestation Partner — a combinatorial infeasibility that increases with each additional attestation
+- The prover cannot author the Observation Point evidence - it is captured by parties outside the prover's trust boundary
+- The prover cannot author the Primary Attestor attestation - it is generated by a structurally independent party
+- The prover cannot author additional Attestation Partner attestations - each is generated independently
+- Fabricating a Proof Construct requires the simultaneous compromise of the prover system, at least one independent Observation Point, the Primary Attestor, and every enrolled Attestation Partner - a combinatorial infeasibility that increases with each additional attestation
 - The convergent, real-time queryability of independent attestations means fabrication cannot be retroactive
 
 These structural properties produce a standard of proof that satisfies the convergent-testimony model used in legal, regulatory, and insurance proceedings.
 
 ---
 
-## Section 11 — Valid Proof Event
+## Section 11 - Valid Proof Event
 
 ### 11.1 Definition
 
@@ -273,21 +273,21 @@ A **Valid Proof Event** is a sealed, attested ProofBundle™ produced from one o
 
 A ProofBundle™ is a Valid Proof Event if and only if all of the following conditions are satisfied:
 
-**C-001** — `commitment_hash` and `randomness_source_value` MUST be present. The NIST Beacon pulse referenced MUST be independently retrievable and MUST match the recorded value.
+**C-001** - `commitment_hash` and `randomness_source_value` MUST be present. The NIST Beacon pulse referenced MUST be independently retrievable and MUST match the recorded value.
 
-**C-002** — The Beacon timestamp MUST precede `execution_start_ts`. Any ProofBundle™ where `execution_start_ts` precedes or equals the Beacon timestamp is a Defective Proof.
+**C-002** - The Beacon timestamp MUST precede `execution_start_ts`. Any ProofBundle™ where `execution_start_ts` precedes or equals the Beacon timestamp is a Defective Proof.
 
-**C-003** — The Beacon pulse value MUST be independently retrievable from the NIST Randomness Beacon public archive. A pulse value that cannot be retrieved or does not match invalidates the proof.
+**C-003** - The Beacon pulse value MUST be independently retrievable from the NIST Randomness Beacon public archive. A pulse value that cannot be retrieved or does not match invalidates the proof.
 
-**C-004** — A ProofBundle™ asserting T5 (SEALED) MUST carry a valid `seal_signature` over `seal_hash`, verified against the Primary Attestor's public key at ProofRegister™.com.
+**C-004** - A ProofBundle™ asserting T5 (SEALED) MUST carry a valid `seal_signature` over `seal_hash`, verified against the Primary Attestor's public key at ProofRegister™.com.
 
-**C-005** — For any ProofBundle™ that is not the genesis bundle in a ProofChain™, `chain_prev_hash` MUST equal the `seal_hash` of the immediately preceding bundle.
+**C-005** - For any ProofBundle™ that is not the genesis bundle in a ProofChain™, `chain_prev_hash` MUST equal the `seal_hash` of the immediately preceding bundle.
 
-**C-006** — A break in the ProofChain™ at any position invalidates all subsequent ProofBundles. Prior bundles remain valid if they independently satisfy all other conditions.
+**C-006** - A break in the ProofChain™ at any position invalidates all subsequent ProofBundles. Prior bundles remain valid if they independently satisfy all other conditions.
 
-**C-007** — A Valid Proof Event MUST have `attestation_status` of ATTESTED in the Primary Attestor's `attestation_registry` entry at the time of verification.
+**C-007** - A Valid Proof Event MUST have `attestation_status` of ATTESTED in the Primary Attestor's `attestation_registry` entry at the time of verification.
 
-**C-008** — `attestation_status` MUST be queryable by the Relying Party without prover cooperation via the `verification_endpoint` field of each `attestation_registry` entry. The Primary Attestor verification endpoint is published at ProofRegister™.com.
+**C-008** - `attestation_status` MUST be queryable by the Relying Party without prover cooperation via the `verification_endpoint` field of each `attestation_registry` entry. The Primary Attestor verification endpoint is published at ProofRegister™.com.
 
 ---
 
@@ -331,25 +331,25 @@ A Valid Proof Event MUST achieve at minimum T2 (COMMITTED). ProofBundles at T1 (
 
 Non-interactive. No Prover communication required at any step.
 
-**Step 1 — Bundle Integrity**
+**Step 1 - Bundle Integrity**
 Compute SHA-256 of canonical serialization of all fields except `seal_hash`. Pass: matches `seal_hash`. Fail: `BUNDLE_HASH_MISMATCH`.
 
-**Step 2 — Pre-Execution Commitment**
+**Step 2 - Pre-Execution Commitment**
 Retrieve NIST Beacon pulse matching `randomness_source_value`. Confirm Beacon timestamp precedes `execution_start_ts`. Fail codes: `BEACON_NOT_RETRIEVABLE`, `BEACON_VALUE_MISMATCH`, `COMMITMENT_ORDERING_VIOLATION`.
 
-**Step 3 — Primary Attestor Signature**
+**Step 3 - Primary Attestor Signature**
 Retrieve Primary Attestor public key from ProofRegister™.com. Verify `seal_signature` against `seal_hash`. Fail codes: `ATTESTOR_KEY_NOT_RETRIEVABLE`, `ATTESTOR_SIGNATURE_INVALID`.
 
-**Step 4 — ProofChain™ Integrity**
+**Step 4 - ProofChain™ Integrity**
 If `chain_prev_hash` is not null, retrieve preceding bundle. Confirm `chain_prev_hash` equals preceding bundle `seal_hash`. Fail code: `CHAIN_HASH_MISMATCH`.
 
-**Step 5 — Evidence Bundle Integrity**
+**Step 5 - Evidence Bundle Integrity**
 For each record in `evidence_bundle`, retrieve artifact and compute SHA-256. Confirm hash matches. Fail code: `EVIDENCE_HASH_MISMATCH`.
 
-**Step 6 — Attestation Status**
+**Step 6 - Attestation Status**
 Query `verification_endpoint` for each `attestation_registry` entry. Primary Attestor MUST return ATTESTED. Fail codes: `ATTESTATION_STATUS_SUSPENDED`, `ATTESTATION_STATUS_REVOKED`, `REGISTRY_NOT_REACHABLE`.
 
-**Step 7 — Corroboration Tier**
+**Step 7 - Corroboration Tier**
 Confirm `corroboration_tier` is T2 or higher and `evidence_bundle` is consistent with claimed tier. Fail codes: `TIER_INSUFFICIENT`, `TIER_EVIDENCE_INCONSISTENT`.
 
 **Verification Outcomes**
@@ -387,13 +387,13 @@ No prover assertion, verbal representation, or supplementary documentation is re
 
 ---
 
-## Section 12 — Extension Framework
+## Section 12 - Extension Framework
 
 ### 12.1 Purpose
 
 The Extension Framework provides a structured mechanism for implementers, Attestation Partners, and future versions of this specification to add domain-specific, jurisdictional, or institutional fields to a ProofBundle™ without altering the core verification procedure.
 
-Extensions are sealed within the ProofBundle™ — included in the `seal_hash` computation — and are therefore tamper-evident.
+Extensions are sealed within the ProofBundle™ - included in the `seal_hash` computation - and are therefore tamper-evident.
 
 ---
 
@@ -411,9 +411,9 @@ Extensions are sealed within the ProofBundle™ — included in the `seal_hash` 
 
 ### 12.3 Criticality
 
-**CRITICAL** — Proof Verifier MUST process. Unrecognized CRITICAL extension → DEFECTIVE outcome.
+**CRITICAL** - Proof Verifier MUST process. Unrecognized CRITICAL extension → DEFECTIVE outcome.
 
-**INFORMATIONAL** — Proof Verifier MAY skip without affecting verification outcome.
+**INFORMATIONAL** - Proof Verifier MAY skip without affecting verification outcome.
 
 ---
 
@@ -446,31 +446,31 @@ A ProofBundle™ generated under DKP v1.0 with no `extensions` field is valid. A
 
 ---
 
-## Section 13 — Proof Verifier
+## Section 13 - Proof Verifier
 
 ### 13.1 Definition
 
-**Proof Verifier** — A conformant implementation of the DKP verification procedure that accepts a ProofBundle™ as input, executes all required verification steps, processes extensions according to their criticality, and produces a signed **Verification Report** as output. Non-interactive. No Prover communication required.
+**Proof Verifier** - A conformant implementation of the DKP verification procedure that accepts a ProofBundle™ as input, executes all required verification steps, processes extensions according to their criticality, and produces a signed **Verification Report** as output. Non-interactive. No Prover communication required.
 
 ---
 
 ### 13.2 Conformance Requirements
 
-**PV-001** — Execute all verification steps in order. No skipping, reordering, or parallelization that masks earlier failures.
+**PV-001** - Execute all verification steps in order. No skipping, reordering, or parallelization that masks earlier failures.
 
-**PV-002** — Process all CRITICAL extensions. Unrecognized CRITICAL extension → `CRITICAL_EXTENSION_UNRECOGNIZED` → DEFECTIVE.
+**PV-002** - Process all CRITICAL extensions. Unrecognized CRITICAL extension → `CRITICAL_EXTENSION_UNRECOGNIZED` → DEFECTIVE.
 
-**PV-003** — Produce a Verification Report for every execution regardless of outcome.
+**PV-003** - Produce a Verification Report for every execution regardless of outcome.
 
-**PV-004** — Executable without Prover cooperation.
+**PV-004** - Executable without Prover cooperation.
 
-**PV-005** — Record UTC timestamp of each step in the Verification Report.
+**PV-005** - Record UTC timestamp of each step in the Verification Report.
 
-**PV-006** — Resolve Primary Attestor public key from ProofRegister™.com. No hard-coded or unchecked cached keys.
+**PV-006** - Resolve Primary Attestor public key from ProofRegister™.com. No hard-coded or unchecked cached keys.
 
-**PV-007** — Treat ProofRegister™.com resolution failure as SUSPENDED, not DEFECTIVE.
+**PV-007** - Treat ProofRegister™.com resolution failure as SUSPENDED, not DEFECTIVE.
 
-**PV-008** — For Valid Proof Stream ProofBundles, execute Step 8 (Attestation Stream Verification) as defined in Section 15.4.
+**PV-008** - For Valid Proof Stream ProofBundles, execute Step 8 (Attestation Stream Verification) as defined in Section 15.4.
 
 ---
 
@@ -549,7 +549,7 @@ A ProofBundle™ generated under DKP v1.0 with no `extensions` field is valid. A
 - **Open source CLI:** github.com/proofprotocol (Apache 2.0)
 - **Hosted verification API:** ProofRegister™.com/verify
 
-The hosted API accepts a `proof_id` or `seal_hash` via HTTP GET and returns a signed Verification Report in JSON. Signed by Craig Thomas Ellrod — the report is itself a non-repudiable attestation of the verification outcome.
+The hosted API accepts a `proof_id` or `seal_hash` via HTTP GET and returns a signed Verification Report in JSON. Signed by Craig Thomas Ellrod - the report is itself a non-repudiable attestation of the verification outcome.
 
 ---
 
@@ -559,7 +559,7 @@ A Verification Report carrying a valid `report_signature` constitutes non-repudi
 
 ---
 
-## Section 14 — Agentic Extension: AI Agents as Provers, Witnesses, and Attestors
+## Section 14 - Agentic Extension: AI Agents as Provers, Witnesses, and Attestors
 
 ### 14.1 Purpose
 
@@ -569,7 +569,7 @@ The DKP Protocol applies without structural modification to AI agents operating 
 
 ### 14.2 The Self-Attestation Problem: Agentic Form
 
-An AI agent can generate plausible, internally consistent, cryptographically sealable records of events that never occurred — at machine speed, without human authorship, without detectable markers of fabrication. Standard cryptographic sealing authenticates the seal, not what is underneath it.
+An AI agent can generate plausible, internally consistent, cryptographically sealable records of events that never occurred - at machine speed, without human authorship, without detectable markers of fabrication. Standard cryptographic sealing authenticates the seal, not what is underneath it.
 
 The DKP Protocol's pre-execution commitment to the NIST Randomness Beacon is the only structural defense currently specified against this failure mode. A fabricated log cannot predate a Beacon pulse that had not yet been published.
 
@@ -602,16 +602,16 @@ A DKP proof event in which the Prover is an AUT, one or more Observation Points 
 
 ### 14.4 Independence Conditions
 
-**IC-001 — Operational Independence**
+**IC-001 - Operational Independence**
 Operated by a party with no financial or reputational interest in the proof outcome.
 
-**IC-002 — Infrastructure Independence**
+**IC-002 - Infrastructure Independence**
 Runs on compute the Prover cannot access, modify, or terminate. ArenaTwin's network isolation is the reference implementation.
 
-**IC-003 — Epistemic Independence**
+**IC-003 - Epistemic Independence**
 No knowledge of the Prover's intended outcome before execution. NIST Beacon commitment enforces this structurally.
 
-**IC-004 — Instructional Independence**
+**IC-004 - Instructional Independence**
 Operates under instructions authored before the proof event that the Prover cannot modify.
 
 Failure of IC-001 or IC-002 is a permanent disqualification. Failure of IC-003 or IC-004 is remediable by resetting with a new commitment.
@@ -655,11 +655,11 @@ None produce a pre-committed, independently witnessed, independently attested, c
 
 ---
 
-## Section 15 — Valid Proof Stream
+## Section 15 - Valid Proof Stream
 
 ### 15.1 Definition
 
-A **Valid Proof Stream** is a continuous, live-queryable sequence of Valid Proof Events across time. Each Atomic Execution Unit is attested in real time as it executes — not deferred to seal time. The stream is queryable during execution at ProofRegister™.com/stream/{proof_id}.
+A **Valid Proof Stream** is a continuous, live-queryable sequence of Valid Proof Events across time. Each Atomic Execution Unit is attested in real time as it executes - not deferred to seal time. The stream is queryable during execution at ProofRegister™.com/stream/{proof_id}.
 
 A Valid Proof Stream is composed of Valid Proof Events. A Valid Proof Event can exist without a Valid Proof Stream. A Valid Proof Stream cannot exist without Valid Proof Events as its atomic unit.
 
@@ -715,7 +715,7 @@ Post-Execution:
 
 ---
 
-### 15.4 Step 8 — Valid Proof Stream Verification
+### 15.4 Step 8 - Valid Proof Stream Verification
 
 Executed by Proof Verifier after Step 7 when `attestation_stream` is present and non-empty.
 
@@ -734,7 +734,7 @@ For each event in `attestation_stream`:
 
 **GET /stream/{proof_id}**
 
-Publicly queryable without authentication. Exposes cryptographic hash values only — no raw evidence data.
+Publicly queryable without authentication. Exposes cryptographic hash values only - no raw evidence data.
 
 | Response Field | Type | Description |
 |---|---|---|
@@ -762,32 +762,32 @@ No existing AI governance or attestation framework currently specifies or implem
 
 ---
 
-## Section 16 — Prior Art and Category Provenance
+## Section 16 - Prior Art and Category Provenance
 
-Craig Ellrod has been proving system and device behavior under defined test conditions since 2004. The System Under Test (SUT) and Device Under Test (DUT) methodology — documented in Craig's book *Technical Marketing* — is the foundational prior art from which DKP emerges. The Agent Under Test (AUT) and Atomic Execution Unit (AEU) extend this methodology to autonomous AI agents and any domain requiring proof of execution.
+Craig Ellrod has been proving system and device behavior under defined test conditions since 2004. The System Under Test (SUT) and Device Under Test (DUT) methodology - documented in Craig's book *Technical Marketing* - is the foundational prior art from which DKP emerges. The Agent Under Test (AUT) and Atomic Execution Unit (AEU) extend this methodology to autonomous AI agents and any domain requiring proof of execution.
 
 - **2004:** SUT/DUT test methodology developed and documented in *Technical Marketing*
 - **2004–2025:** Thirty-plus years of adversarial validation practice across Cisco, Armor Defense, JupiterOne, and Cequence Security
 - **May 2025:** Craig Ellrod formalizes the Proof Economy™ category and the Continuous Adversarial Evaluation™ (CAE) category. DKP Protocol named and architected
-- **March 24, 2026:** Gartner releases Adversarial Exposure Validation (AEV) category — ten months after Proof Economy™ and CAE coinage by Craig Ellrod
-- **July 4, 2026:** DKP-SPEC-001 v1.1 published — Atomic Execution Unit (AEU), Valid Proof Event, Valid Proof Stream, Extension Framework, Proof Verifier, Agentic Extension, Continuous Attestation
+- **March 24, 2026:** Gartner releases Adversarial Exposure Validation (AEV) category - ten months after Proof Economy™ and CAE coinage by Craig Ellrod
+- **July 4, 2026:** DKP-SPEC-001 v1.1 published - Atomic Execution Unit (AEU), Valid Proof Event, Valid Proof Stream, Extension Framework, Proof Verifier, Agentic Extension, Continuous Attestation
 
 ---
 
-## Section 17 — Companion Standards
+## Section 17 - Companion Standards
 
-- **Proof of Efficacy (PoE) v0.1** — applies DKP to adversarial security agent validation
-- **Proof of Performance (PoP) v0.1** — applies DKP to system performance specification verification
+- **Proof of Efficacy (PoE) v0.1** - applies DKP to adversarial security agent validation
+- **Proof of Performance (PoP) v0.1** - applies DKP to system performance specification verification
 
 Both published by Craig Ellrod under CC BY-ND 4.0.
 
 ---
 
-## Section 18 — Certification
+## Section 18 - Certification
 
 The DKP Protocol specification is published under Creative Commons Attribution-NoDerivatives 4.0 International (CC BY-ND 4.0). Any party may implement, reference, or build upon it with attribution.
 
-Certification against DKP — the right to carry the ProofStamp™ mark — is retained by Craig Thomas Ellrod, dba. Craig Ellrod. The protocol is open. The stamp is not.
+Certification against DKP - the right to carry the ProofStamp™ mark - is retained by Craig Thomas Ellrod, dba. Craig Ellrod. The protocol is open. The stamp is not.
 
 ---
 
