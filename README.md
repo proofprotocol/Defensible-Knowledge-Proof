@@ -787,7 +787,7 @@ Both published by HACKERverse® under CC BY-ND 4.0.
 
 The DKP Protocol specification is published under Creative Commons Attribution-NoDerivatives 4.0 International (CC BY-ND 4.0). Any party may implement, reference, or build upon it with attribution.
 
-Certification against DKP — the right to carry the ProofStamp mark — is retained by HACKERverse®. The protocol is open. The stamp is not.
+Certification against DKP — the right to carry the ProofStamp mark — is retained by Nebulonium, Inc., dba. HACKERverse®. The protocol is open. The stamp is not.
 
 ---
 
