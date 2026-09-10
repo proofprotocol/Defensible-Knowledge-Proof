@@ -258,9 +258,12 @@ A conformant Proof Verifier executes all verification steps in order without ski
 *Full Verification Report format and normative failure codes are maintained in HACKERverse's proprietary reference implementation.*
 
 ### 13.3 Reference Implementation
-Hosted verification API: ProofRegister™.com/verify
+
+Hosted verification API: ProofRegister.com/verify
 
 The hosted API accepts a proof identifier via HTTP GET and returns a signed Verification Report in JSON, signed by Nebulonium, Inc. - the report is itself a non-repudiable attestation of the verification outcome.
+
+An open-source CLI reference implementation is planned but not yet published.
 
 ### 13.4 Signed Verification Reports as Secondary Proof Constructs
 A Verification Report carrying a valid signature constitutes non-repudiable evidence of the verification outcome, attestation status, and verifier identity at the time of verification. Relying Parties may submit a signed Verification Report as primary evidence without requiring real-time access to ProofRegister™.com or the original ProofBundle™.
