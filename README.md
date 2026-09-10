@@ -22,24 +22,24 @@ Zenodo DOI: 10.5281/zenodo.21379780 — Published 2026-07-15
 - v1.0 - original release
 
 ## Contents
-- Section 1 - Overview
-- Section 2 - The Problem DKP Solves
-- Section 3 - Architecture
-- Section 4 - Definitions
-- Section 5 - The Five-Tier Corroboration Model
-- Section 6 - Pre-Execution Commitment
-- Section 7 - Attestation Architecture
-- Section 8 - DKP ProofBundle™ Format
-- Section 9 - Attestation Registry Entry Format
-- Section 10 - Zero-Knowledge Proofs
-- Section 11 - Valid Proof Event
-- Section 12 - Extension Framework
-- Section 13 - Proof Verifier
-- Section 14 - Agentic Extension
-- Section 15 - Valid Proof Stream
-- Section 16 - Prior Art and Category Provenance
-- Section 17 - Companion Standards
-- Section 18 - Certification
+- [Section 1 - Overview](#section-1---overview)
+- [Section 2 - The Problem DKP Solves](#section-2---the-problem-dkp-solves)
+- [Section 3 - Architecture](#section-3---architecture)
+- [Section 4 - Definitions](#section-4---definitions)
+- [Section 5 - The Five-Tier Corroboration Model](#section-5---the-five-tier-corroboration-model)
+- [Section 6 - Pre-Execution Commitment](#section-6---pre-execution-commitment)
+- [Section 7 - Attestation Architecture](#section-7---attestation-architecture-from-evidence-to-proof)
+- [Section 8 - DKP ProofBundle™ Format](#section-8---dkp-proofbundle-format)
+- [Section 9 - Attestation Registry Entry Format](#section-9---attestation-registry-entry-format)
+- [Section 10 - Zero-Knowledge Proofs](#section-10---zero-knowledge-proofs-where-they-fall-short)
+- [Section 11 - Valid Proof Event](#section-11---valid-proof-event)
+- [Section 12 - Extension Framework](#section-12---extension-framework)
+- [Section 13 - Proof Verifier](#section-13---proof-verifier)
+- [Section 14 - Agentic Extension](#section-14---agentic-extension-ai-agents-as-provers-witnesses-and-attestors)
+- [Section 15 - Valid Proof Stream](#section-15---valid-proof-stream)
+- [Section 16 - Prior Art and Category Provenance](#section-16---prior-art-and-category-provenance)
+- [Section 17 - Companion Standards](#section-17---companion-standards)
+- [Section 18 - Certification](#section-18---certification)
 
 ## Section 1 - Overview
 
