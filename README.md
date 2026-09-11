@@ -4,14 +4,14 @@ Zenodo DOI: 10.5281/zenodo.21379780 — Published 2026-07-15
 
 **Defensible Knowledge Proof (DKP) - Cryptographic Proof Framework for Independently Verifiable Execution Event Validation**
 
-**Version:** 1.1 - Public Specification
-**Issued by:** HACKERverse® / Nebulonium, Inc.
-**Author:** Craig Ellrod, Founder & CEO
-**License:** Creative Commons Attribution-NoDerivatives 4.0 International (CC BY-ND 4.0)
-**Document ID:**DKP-SPEC-001
-**Status:** Published
-**Maintained by:** Proof Economy™ Standards Alliance (PESA)
-**Specification URI:** proofprotocol.io
+Version: 1.1 - Public Specification
+Issued by: HACKERverse® / Nebulonium, Inc.
+Author: Craig Ellrod, Founder & CEO
+License: Creative Commons Attribution-NoDerivatives 4.0 International (CC BY-ND 4.0)
+Document ID: DKP-SPEC-001
+Status: Published
+Maintained by: Proof Economy™ Standards Alliance (PESA)
+Specification URI: proofprotocol.io
 
 > Proof Protocol™ is not a blockchain. No token. No wallet. No chain. No gas fees. Proof is anchored to the NIST Randomness Beacon. The stamp is earned, not minted.
 
@@ -22,6 +22,7 @@ Zenodo DOI: 10.5281/zenodo.21379780 — Published 2026-07-15
 - v1.0 - original release
 
 ## Contents
+
 - [Section 1 - Overview](#section-1---overview)
 - [Section 2 - The Problem DKP Solves](#section-2---the-problem-dkp-solves)
 - [Section 3 - Architecture](#section-3---architecture)
