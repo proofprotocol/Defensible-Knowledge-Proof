@@ -1,6 +1,6 @@
 Zenodo DOI: 10.5281/zenodo.21379780 — Published 2026-07-15
 
-# PP-SPEC-001 · Proof Protocol™ Specification v1.1
+# DKP-SPEC-001 · Defensible Knowledge Proof Protocol Specification v1.1
 
 **Defensible Knowledge Proof (DKP) - Cryptographic Proof Framework for Independently Verifiable Execution Event Validation**
 
@@ -8,7 +8,7 @@ Zenodo DOI: 10.5281/zenodo.21379780 — Published 2026-07-15
 **Issued by:** HACKERverse® / Nebulonium, Inc.
 **Author:** Craig Ellrod, Founder & CEO
 **License:** Creative Commons Attribution-NoDerivatives 4.0 International (CC BY-ND 4.0)
-**Document ID:** PP-SPEC-001
+**Document ID:**DKP-SPEC-001
 **Status:** Published
 **Maintained by:** Proof Economy™ Standards Alliance (PESA)
 **Specification URI:** proofprotocol.io
