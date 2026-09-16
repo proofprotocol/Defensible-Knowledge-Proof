@@ -52,6 +52,10 @@ DKP is the underlying protocol for two companion standards:
 - Proof of Efficacy (PoE) - did the security agent work under adversarial conditions?
 - Proof of Performance (PoP) - did the system meet its performance specification under operational conditions?
 
+## Position on Evidence Standards
+
+Emerging standards for tracking agentic behavior boundaries, including the Proof-of-Control Initiative, are evidence-generation frameworks: they establish what must be tracked and reported. They do not resolve the Self-Attestation Problem described below, since evidence generated within a system's own defined boundaries remains authored inside a single organizational trust boundary. DKP treats these frameworks as upstream infrastructure, not competing standards. As evidence-generation adoption grows, so does demand for the independent Attestation layer that converts evidence into a Proof Construct. Craig Ellrod participates in these working groups as a founding contributor and positions itself as the independent proof layer this and comparable standards require to satisfy legal, regulatory, and insurance evidentiary thresholds.
+
 ## Section 2 - The Problem DKP Solves
 
 Every vendor and every AI agent attests to the efficacy of its own behavior. The vendor builds the product, runs the tests, interprets the results, and authors the report. The AI agent executes the action and generates the log. The buyer or relying party receives a claim. There is no structural mechanism by which the buyer can independently verify whether that claim reflects what actually happened.
