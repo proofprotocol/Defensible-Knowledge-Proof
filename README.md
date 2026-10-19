@@ -7,7 +7,7 @@ Zenodo DOI: 10.5281/zenodo.21379780 — Published 2026-07-15
 Version: 1.1 - Public Specification
 Issued by: Craig Thomas Ellrod.
 Author: Craig Ellrod, Founder & CEO
-License: Creative Commons Attribution-NoDerivatives 4.0 International (CC BY-ND 4.0)
+License: Apache License 2.0 (Apache License 2.0)
 Document ID: DKP-SPEC-001
 Status: Published
 Maintained by: Proof Economy™ Standards Alliance (PESA)
@@ -352,11 +352,11 @@ Craig Ellrod has been proving system and device behavior under defined test cond
 - Proof of Efficacy (PoE) v0.1 - applies DKP to adversarial security agent validation
 - Proof of Performance (PoP) v0.1 - applies DKP to system performance specification verification
 
-Both published by Craig Ellrod under CC BY-ND 4.0.
+Both published by Craig Ellrod under Apache License 2.0.
 
 ## Section 18 - Certification
 
-The DKP Protocol specification is published under Creative Commons Attribution-NoDerivatives 4.0 International (CC BY-ND 4.0). Any party may implement, reference, or build upon it with attribution.
+The DKP Protocol specification is published under Apache License 2.0 (Apache License 2.0). Any party may implement, reference, or build upon it with attribution.
 
 Certification against DKP - the right to carry the ProofStamp™ mark - is retained by Craig Thomas Ellrod, dba. Craig Ellrod. The protocol is open. The stamp is not.
 
