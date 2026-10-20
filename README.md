@@ -5,7 +5,7 @@ Zenodo DOI: 10.5281/zenodo.21379780 — Published 2026-07-15
 **Defensible Knowledge Proof (DKP) - Cryptographic Proof Framework for Independently Verifiable Execution Event Validation**
 
 Version: 1.1 - Public Specification
-Issued by: HACKERverse® / Nebulonium, Inc.
+Issued by: Craig Thomas Ellrod.
 Author: Craig Ellrod, Founder & CEO
 License: Apache License 2.0 (Apache License 2.0)
 Document ID: DKP-SPEC-001
@@ -54,7 +54,7 @@ DKP is the underlying protocol for two companion standards:
 
 ## Position on Evidence Standards
 
-Emerging standards for tracking agentic behavior boundaries, including the Proof-of-Control Initiative, are evidence-generation frameworks: they establish what must be tracked and reported. They do not resolve the Self-Attestation Problem described below, since evidence generated within a system's own defined boundaries remains authored inside a single organizational trust boundary. DKP treats these frameworks as upstream infrastructure, not competing standards. As evidence-generation adoption grows, so does demand for the independent Attestation layer that converts evidence into a Proof Construct. HACKERverse participates in these working groups as a founding contributor and positions itself as the independent proof layer this and comparable standards require to satisfy legal, regulatory, and insurance evidentiary thresholds.
+Emerging standards for tracking agentic behavior boundaries, including the Proof-of-Control Initiative, are evidence-generation frameworks: they establish what must be tracked and reported. They do not resolve the Self-Attestation Problem described below, since evidence generated within a system's own defined boundaries remains authored inside a single organizational trust boundary. DKP treats these frameworks as upstream infrastructure, not competing standards. As evidence-generation adoption grows, so does demand for the independent Attestation layer that converts evidence into a Proof Construct. Craig Thomas Ellrod participates in these working groups as a founding contributor and positions itself as the independent proof layer this and comparable standards require to satisfy legal, regulatory, and insurance evidentiary thresholds.
 
 ## Section 2 - The Problem DKP Solves
 
@@ -98,15 +98,15 @@ The DKP Protocol operates on a layered architecture:
 | Commitment Hash | The cryptographic hash constituting the pre-execution commitment record. |
 | ArenaTwin | A dynamically instantiated isolated digital twin of the target system or Agent Under Test, destroyed after proof completion. |
 | Observation Point | An independent evidence capture mechanism deployed outside the prover system's organizational trust boundary. The prover cannot author, modify, or suppress evidence captured by an Observation Point. |
-| Primary Attestor | A structurally independent attestation authority deployed outside the prover system's organizational trust boundary. Automatically attests every sealed DKP ProofBundle™ at T5 completion. In a base HACKERverse® deployment, operated by NEBULONIUM, Inc. |
+| Primary Attestor | A structurally independent attestation authority deployed outside the prover system's organizational trust boundary. Automatically attests every sealed DKP ProofBundle™ at T5 completion. In a base deployment, operated by Craig Thomas Ellrod |
 | Attestation Partner | Any independent institutional party - including insurers, auditors, regulators, legal counsel, and certification bodies - that independently reviews a sealed DKP ProofBundle™ and registers a signed attestation in the Attestation Registry. |
 | Attestation Registry | A structured component of the DKP ProofBundle™ recording attestations from the Primary Attestor and any enrolled Attestation Partners. |
 | DKP ProofBundle™ | The sealed, immutable artifact constituting a Valid Proof Event. |
-| ProofRegister™ | The HACKERverse® public registry of sealed DKP ProofBundles. Publicly queryable. Contains only cryptographic hash values - no raw evidence data exposed publicly. |
-| ProofVault™ | The HACKERverse® private, offline store of corroborating evidence for each DKP tier. Access-controlled. |
+| ProofRegister™ | The public registry of sealed DKP ProofBundles. Publicly queryable. Contains only cryptographic hash values - no raw evidence data exposed publicly. |
+| ProofVault™ | The private, offline store of corroborating evidence for each DKP tier. Access-controlled. |
 | ProofChain™ | A sequential linked chain of DKP ProofBundles, each containing the seal hash of the preceding bundle. |
-| ProofStamp™ | The HACKERverse® certification mark issued upon successful completion of a DKP pipeline. |
-| Proof Correlation Identifier (PCID) | A globally unique identifier for a DKP proof event. HACKERverse® operates as the independent custodian in the PCID architecture. |
+| ProofStamp™ | The certification mark issued upon successful completion of a DKP pipeline. |
+| Proof Correlation Identifier (PCID) | A globally unique identifier for a DKP proof event. Craig Thomas Ellrod operates as the independent custodian in the PCID architecture. |
 | Proof Efficacy Score (PES) | A derived metric computed from the corroboration tier, control outcome, evidence completeness, and Attestation Registry depth. |
 | Control Outcome | A discrete classification of AEU execution behavior. See Section 11.3. |
 | Relying Party | Any entity that consumes a ProofBundle™ as evidence and requires independent assurance of its validity without relying on prover assertions. |
@@ -130,7 +130,7 @@ The DKP Protocol assigns each proof event a corroboration tier based on the numb
 
 A ProofBundle™ that has not received Primary Attestor attestation is classified as a T4 artifact, not a T5 Sealed Proof Construct.
 
-*Detailed field-level evidence requirements per tier are maintained in HACKERverse's proprietary reference implementation.*
+*Detailed field-level evidence requirements per tier are maintained in Craig Thomas Ellrod's proprietary reference implementation.*
 
 ## Section 6 - Pre-Execution Commitment
 
@@ -163,11 +163,11 @@ Each additional Attestation Partner increases proof strength - from Primary Atte
 
 ## Section 8 - DKP ProofBundle™ Format
 
-The field-level schema for the DKP ProofBundle™ — including commitment hash structure, evidence bundle format, corroboration tier encoding, and seal computation — is maintained as part of HACKERverse's proprietary reference implementation. Available to Attestation Partners and licensees under separate written terms.
+The field-level schema for the DKP ProofBundle™ — including commitment hash structure, evidence bundle format, corroboration tier encoding, and seal computation — is maintained as part of Craig Thomas Ellrod's proprietary reference implementation. Available to Attestation Partners and licensees under separate written terms.
 
 ## Section 9 - Attestation Registry Entry Format
 
-The field-level schema for Attestation Registry entries is maintained as part of HACKERverse's proprietary reference implementation. Available to Attestation Partners and licensees under separate written terms.
+The field-level schema for Attestation Registry entries is maintained as part of Craig Thomas Ellrod's proprietary reference implementation. Available to Attestation Partners and licensees under separate written terms.
 
 ## Section 10 - Zero-Knowledge Proofs: Where They Fall Short
 
@@ -222,7 +222,7 @@ A Valid Proof Event MUST achieve at minimum T2 (COMMITTED). ProofBundles at T1 (
 ### 11.5 Verification Procedure
 Non-interactive. No Prover communication required at any step. The verification procedure checks bundle integrity, pre-execution commitment validity, Primary Attestor signature, ProofChain™ integrity, evidence bundle integrity, attestation status, and corroboration tier sufficiency.
 
-*Full step-by-step verification procedure and machine-readable failure codes are maintained in HACKERverse's proprietary reference implementation.*
+*Full step-by-step verification procedure and machine-readable failure codes are maintained in Craig Thomas Ellrod's proprietary reference implementation.*
 
 ### 11.6 Non-Repudiation Statement
 A ProofBundle™ that passes all verification steps constitutes non-repudiable evidence that: an Atomic Execution Unit set was defined and committed to prior to execution using a value neither party controlled; the AEU set was executed in the configuration specified; the evidence artifacts have not been altered since sealing; a structurally independent Primary Attestor confirmed the integrity of the ProofBundle™ at the time of sealing; and the current attestation status reflects an active, unrevoked attestation. No prover assertion, verbal representation, or supplementary documentation is required. The proof speaks for itself.
@@ -245,9 +245,9 @@ The Extension Framework provides a structured mechanism for implementers, Attest
 - **INFORMATIONAL** - Proof Verifier MAY skip without affecting verification outcome.
 
 ### 12.3 Extension Registry
-HACKERverse maintains a public Extension Registry at ProofRegister™.com/extensions, covering DKP protocol version, execution manifest, campaign framework references, environment profile, agentic proof metadata, attestation stream data, insurance fields, and regulatory disclosure fields.
+Craig Thomas Ellrod maintains a public Extension Registry at ProofRegister™.com/extensions, covering DKP protocol version, execution manifest, campaign framework references, environment profile, agentic proof metadata, attestation stream data, insurance fields, and regulatory disclosure fields.
 
-*Full extension object field schema is maintained in HACKERverse's proprietary reference implementation.*
+*Full extension object field schema is maintained in Craig Thomas Ellrod's proprietary reference implementation.*
 
 ### 12.4 Forward Compatibility
 A ProofBundle™ generated under DKP v1.0 with no extensions field is valid. A conformant v1.2 Proof Verifier MUST treat an absent extensions field as equivalent to an empty array.
@@ -260,13 +260,13 @@ Proof Verifier - A conformant implementation of the DKP verification procedure t
 ### 13.2 Conformance Requirements
 A conformant Proof Verifier executes all verification steps in order without skipping or reordering; processes all CRITICAL extensions; produces a Verification Report for every execution regardless of outcome; is executable without Prover cooperation; records a UTC timestamp for each step; resolves the Primary Attestor public key from ProofRegister™.com without relying on hard-coded or unchecked cached keys; and treats resolution failure as SUSPENDED rather than DEFECTIVE.
 
-*Full Verification Report format and normative failure codes are maintained in HACKERverse's proprietary reference implementation.*
+*Full Verification Report format and normative failure codes are maintained in Craig Thomas Ellrod's proprietary reference implementation.*
 
 ### 13.3 Reference Implementation
 
 Hosted verification API: ProofRegister.com/verify
 
-The hosted API accepts a proof identifier via HTTP GET and returns a signed Verification Report in JSON, signed by Nebulonium, Inc. - the report is itself a non-repudiable attestation of the verification outcome.
+The hosted API accepts a proof identifier via HTTP GET and returns a signed Verification Report in JSON, signed by Craig Thomas Ellrod - the report is itself a non-repudiable attestation of the verification outcome.
 
 An open-source CLI reference implementation is planned but not yet published.
 
@@ -304,10 +304,10 @@ Failure of IC-001 or IC-002 is a permanent disqualification. Failure of IC-003 o
 
 | Role | Description | Trust Boundary |
 |---|---|---|
-| Threat Actor | Executes adversarial AEUs against the AUT. In HACKERverse deployments: CHOMP™. | HACKERverse. Outside Prover. |
+| Threat Actor | Executes adversarial AEUs against the AUT. In reference deployments: CHOMP™. | Outside Prover. |
 | Agent Under Test (AUT) | The AI agent being proven. | Prover. |
 | Independent AI Agent Witness | Captures real-time execution telemetry. Must satisfy IC-001–IC-004. | Outside both Prover and Threat Actor. |
-| Primary Attestor | Attests sealed ProofBundle™ and Attestation Stream Events. In HACKERverse: Nebulonium, Inc. | HACKERverse. Outside Prover. |
+| Primary Attestor | Attests sealed ProofBundle™ and Attestation Stream Events. In reference deployments: Craig Thomas Ellrod. | Outside Prover. |
 
 ### 14.6 Why No Existing Framework Closes This Gap
 Vendor self-attestation is structurally identical to the Self-Attestation Problem. Red team reports are point-in-time and not continuously verifiable. Automated benchmarks place the Observation Point inside the Prover's trust boundary. Audit logs are generated by the agent or operator and remain subject to agentic fabrication risk. None produce a pre-committed, independently witnessed, independently attested, continuously queryable proof artifact. DKP does.
@@ -323,7 +323,7 @@ The Valid Proof Stream is the DKP Protocol's implementation of continuous attest
 
 ### 15.2 Attestation Stream Event Format
 
-The field-level schema for Attestation Stream Events is maintained as part of HACKERverse's proprietary reference implementation. Available under separate written terms.
+The field-level schema for Attestation Stream Events is maintained as part of Craig Thomas Ellrod's proprietary reference implementation. Available under separate written terms.
 
 ### 15.3 Relationship to POCI Level 3
 
@@ -358,12 +358,12 @@ Both published by HACKERverse® under Apache License 2.0.
 
 The DKP Protocol specification is published under Apache License 2.0 (Apache License 2.0). Any party may implement, reference, or build upon it with attribution.
 
-Certification against DKP - the right to carry the ProofStamp™ mark - is retained by Nebulonium, Inc., dba. HACKERverse®. The protocol is open. The stamp is not.
+Certification against DKP - the right to carry the ProofStamp™ mark - is retained by Craig Thomas Ellrod. The protocol is open. The stamp is not.
 
 ## Contact
 
 Craig Ellrod
-Founder and CEO, NEBULONIUM, Inc. (dba HACKERverse® / World Hacker Games™)
-HACKERverse®.ai | ProofRegister™.com | proofprotocol.io
+Original inventor, Proof Protocol
+ProofRegister™.com | proofprotocol.io
 
-*This document may be freely shared, referenced, and built upon with attribution. Certification rights are retained by HACKERverse®.*
+*This document may be freely shared, referenced, and built upon with attribution. Certification rights are retained by Craig Thomas Ellrod.*
