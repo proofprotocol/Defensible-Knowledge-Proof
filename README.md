@@ -7,7 +7,7 @@ Zenodo DOI: 10.5281/zenodo.21379780 - Published 2026-07-15
 Version: 1.1 - Public Specification
 Issued by: Craig Thomas Ellrod.
 Author: Craig Ellrod, Founder & CEO
-License: Apache License 2.0 (Apache License 2.0)
+License: CC BY 4.0 (earlier releases Apache License 2.0)
 Document ID: DKP-SPEC-001
 Status: Published
 Maintained by: Craig Thomas Ellrod
@@ -357,7 +357,7 @@ Both published by Craig Ellrod under Apache License 2.0.
 
 ## Section 18 - Certification
 
-The DKP Protocol specification is published under Apache License 2.0 (Apache License 2.0). Any party may implement, reference, or build upon it with attribution.
+The DKP Protocol specification is published under CC BY 4.0 (earlier releases Apache License 2.0). Any party may implement, reference, or build upon it with attribution.
 
 Certification against DKP - the right to carry the ProofStamp™ mark - is retained by Craig Thomas Ellrod. The protocol is open. The stamp is not.
 
